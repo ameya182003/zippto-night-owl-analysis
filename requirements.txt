@@ -1,0 +1,11 @@
+duckdb
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+pyarrow
+streamlit
+plotly
+reportlab
+pillow

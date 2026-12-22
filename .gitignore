@@ -1,0 +1,3 @@
+outputs/zippto.duckdb
+__pycache__/
+data/orders.csv
