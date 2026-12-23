@@ -1,0 +1,21 @@
+hour_band,city,orders,cm_per_order,variable_cm_per_order,store_cost_per_order
+1 Night (00-04),Bengaluru,10070,-1.77,49.39,51.16
+1 Night (00-04),Gurugram,5239,-50.65,47.68,98.34
+1 Night (00-04),Hyderabad,5061,-52.14,49.65,101.8
+1 Night (00-04),Mumbai,8973,-9.41,48.01,57.42
+2 Morning (06-12),Bengaluru,10267,97.7,97.7,0.0
+2 Morning (06-12),Gurugram,5413,98.12,98.12,0.0
+2 Morning (06-12),Hyderabad,5523,96.94,96.94,0.0
+2 Morning (06-12),Mumbai,9342,97.62,97.62,0.0
+3 Afternoon (12-17),Bengaluru,13182,99.5,99.5,0.0
+3 Afternoon (12-17),Gurugram,7121,99.33,99.33,0.0
+3 Afternoon (12-17),Hyderabad,7035,98.11,98.11,0.0
+3 Afternoon (12-17),Mumbai,12097,98.39,98.39,0.0
+4 Evening (17-22),Bengaluru,20273,96.97,96.97,0.0
+4 Evening (17-22),Gurugram,10625,98.04,98.04,0.0
+4 Evening (17-22),Hyderabad,10467,97.99,97.99,0.0
+4 Evening (17-22),Mumbai,18382,97.74,97.74,0.0
+5 Late evening (22-24),Bengaluru,4957,88.85,88.85,0.0
+5 Late evening (22-24),Gurugram,2611,90.26,90.26,0.0
+5 Late evening (22-24),Hyderabad,2556,91.37,91.37,0.0
+5 Late evening (22-24),Mumbai,4532,90.41,90.41,0.0

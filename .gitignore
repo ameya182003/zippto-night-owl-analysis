@@ -1,3 +1,8 @@
 outputs/zippto.duckdb
 __pycache__/
 data/orders.csv
+.env
+env/
+.streamlit/secrets.toml
+*.env
+!.env.example
