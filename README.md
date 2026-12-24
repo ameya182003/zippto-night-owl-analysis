@@ -139,14 +139,6 @@ python tests/verify_pandas.py
 python tests/test_ask_data.py
 ```
 
-## AI use
-
-AI tools wrote first drafts of the SQL, statistics, dashboard and report. Checks: a second pandas implementation, dashboard totals against SQL, and three methods for the experiment. Mistakes caught:
-
-- `days / 7` in DuckDB gave wrong week numbers; fixed with `days // 7`.
-- The Ask tab returned only an hour with no values, and explained only the first 30 result rows; both fixed.
-- Its first SQL filter did not stop queries from reading local files; external access is now disabled.
-
 ## Limits
 
 - Only 8 weeks of night data; long-term habit effects cannot be measured.
