@@ -6,7 +6,7 @@ for f in ['sql/00_load.sql','sql/01_clean.sql']: con.execute(open(f).read())
 con.execute(open('sql/04_experiment.sql').read())
 parts = re.split(r'(?m)^-- @', open('sql/05_unit_economics.sql').read()); con.execute(parts[0])
 def blocks(path):
-    for blk in re.split(r'(?m)^@', open(path).read())[1:]:
+    for blk in re.split(r'(?m)^-- @', open(path).read())[1:]:
         head, _, sql = blk.partition('\n'); tag, _, title = head.partition('|'); yield tag.strip(), title.strip(), sql.strip().rstrip(';')
 
 ans = {}
