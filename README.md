@@ -138,10 +138,3 @@ python report/build_report.py --dashboard-url https://zippto-night-owl-am.stream
 python tests/verify_pandas.py
 python tests/test_ask_data.py
 ```
-
-## Limits
-
-- Only 8 weeks of night data; long-term habit effects cannot be measured.
-- Policy scenarios are models, not observed results.
-- The forecast is flat and ignores festivals.
-- If store cost is shared with daytime work, the night loss is somewhat overstated.
