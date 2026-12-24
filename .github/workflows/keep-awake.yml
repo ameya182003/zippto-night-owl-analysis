@@ -1,0 +1,39 @@
+name: keep-awake
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+jobs:
+  visit:
+    runs-on: ubuntu-latest
+    env:
+      APP_URL: "https://zippto-night-owl-am.streamlit.app/"
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps chromium
+      - run: |
+          cat > visit.py << 'EOF'
+          import os, sys, datetime
+          from playwright.sync_api import sync_playwright
+
+          if datetime.date.today() > datetime.date(2027, 1, 10):
+              sys.exit(0)
+
+          with sync_playwright() as p:
+              b = p.chromium.launch()
+              page = b.new_page()
+              page.goto(os.environ["APP_URL"], timeout=120000)
+              page.wait_for_timeout(10000)
+              wake = page.get_by_role("button", name="get this app back up")
+              if wake.count():
+                  wake.click()
+              app = page.frame_locator('iframe[title="streamlitApp"]')
+              app.get_by_text("Ask the data").first.wait_for(timeout=300000)
+              page.wait_for_timeout(15000)
+              print("App is up")
+              b.close()
+          EOF
+          python visit.py
