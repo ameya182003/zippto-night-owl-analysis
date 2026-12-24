@@ -19,7 +19,7 @@ jobs:
           import os, sys, datetime
           from playwright.sync_api import sync_playwright
 
-          if datetime.date.today() > datetime.date(2027, 1, 10):
+          if datetime.date.today() > datetime.date(2027, 2, 1):
               sys.exit(0)
 
           with sync_playwright() as p:
