@@ -23,7 +23,7 @@ Zippto, a 10-minute grocery app, launched midnight-to-4 AM delivery in 4 cities 
 - **Free delivery:** +14.9% night orders per customer (95% CI +10.1% to +19.8%), INR -12.5 profit per customer. Weekly lift fell from +37% to about 0%.
 - **Daytime effect:** no meaningful change in day orders among night customers.
 - **Forecast:** about 3,570 night orders a week for the next 4 weeks.
-- **Recommendation:** charge INR 25 to everyone; trial night delivery only in Bengaluru and Mumbai (modelled, not observed).
+- **Recommendation:** charge INR 25 to everyone; trial night delivery only in Bengaluru and Mumbai (modelled, not observed). Mumbai is borderline (just under break-even in the model).
 
 ## Tech stack
 
@@ -82,7 +82,7 @@ data/*.csv
 
 | Issue | Rows | Fix |
 |---|---|---|
-| Duplicate rows (app and old POS) | 3,702 | One row per order_id, app row preferred |
+| Duplicate rows (same order ID twice) | 3,702 | One row per order_id, app row preferred |
 | City spellings (13 for 4 cities) | 102,359 | City taken from the store table |
 | UTC mixed with IST | 102,224 | Add 5 h 30 min |
 | Refunds stored as separate rows | 10,128 | Attached to the original order |

@@ -31,7 +31,7 @@ delivery: it loses money
 What I recommend
 • Stop free night delivery now. Charge the INR 25 night fee to everyone.
 • Keep night open in Bengaluru and Mumbai only, as a 4-week trial. Close it there too if a store stays below
-about 37 orders a night.
+about 37 orders a night. Mumbai is borderline (just under break-even in the model)
 • Pause night in Gurugram and Hyderabad. They cause 84% of the loss. (Or test running 2 stores instead of
 4.)
 
@@ -44,7 +44,7 @@ free delivery added +14.9% night orders (range +10% to +20%). But every order ga
 customer fell by INR 12.5 (-31%). No new customers were won (21.5% vs 21.2% ordered at night); existing ones
 just ordered more. The boost shrank from +37% in week 1 to 0% in week 8.
 3. The "habit" idea is not visible in the data. Customers who pay the fee order at a flat rate every week (0.079
-to 0.084 orders per person), not a growing one. Night customers also do not order more by day. They are loyal
+to 0.085 orders per person), not a growing one. Night customers also do not order more by day. They are loyal
 (85.72% reorder at night) but few: about 21% of customers.
 
 What could make me wrong
