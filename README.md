@@ -7,7 +7,7 @@ India AI Open, Round 2 · Data Analyst (Gen AI) · Build
 | Deliverable | Link |
 |---|---|
 | Live dashboard | https://zippto-night-owl-am.streamlit.app/ |
-| Report with CFO memo (PDF) | [report/Zippto_Night_Owl_Report.pdf](report/Zippto_Night_Owl_Report.pdf) |
+| Report with CFO memo (PDF) | [View on Google Drive](https://drive.google.com/file/d/19d7ntCkPrBp6Ve-lelhocP47Y98fqpXB/view?usp=sharing) · [PDF in repo](report/Zippto_Night_Owl_Report.pdf) |
 | Answers and queries | [ANSWERS.md](ANSWERS.md), [sql/](sql/) |
 
 If the dashboard shows a sleep screen, click the wake-up button and wait a minute or two.
@@ -73,7 +73,7 @@ data/*.csv
 | M4 Experiment | p.4-5, p.7 | `sql/04_experiment.sql`, `analysis/experiment_stats.py` |
 | M5 Dashboard | p.5 | `app/streamlit_app.py` |
 | M6 CFO memo | p.1 | `report/build_report.py`, `report/CFO_memo.md` |
-| M7 AI judgment | p.6 | this file, below |
+| M7 AI judgment | p.6 | [report PDF](report/Zippto_Night_Owl_Report.pdf) |
 | Bonus | p.5, dashboard | `analysis/bonus.py`, `app/ask_data.py` |
 
 ## Data cleaning
@@ -138,18 +138,3 @@ python report/build_report.py --dashboard-url https://zippto-night-owl-am.stream
 python tests/verify_pandas.py
 python tests/test_ask_data.py
 ```
-
-## AI use
-
-AI tools wrote first drafts of the SQL, statistics, dashboard and report. Checks: a second pandas implementation, dashboard totals against SQL, and three methods for the experiment. Mistakes caught:
-
-- `days / 7` in DuckDB gave wrong week numbers; fixed with `days // 7`.
-- The Ask tab returned only an hour with no values, and explained only the first 30 result rows; both fixed.
-- Its first SQL filter did not stop queries from reading local files; external access is now disabled.
-
-## Limits
-
-- Only 8 weeks of night data; long-term habit effects cannot be measured.
-- Policy scenarios are models, not observed results.
-- The forecast is flat and ignores festivals.
-- If store cost is shared with daytime work, the night loss is somewhat overstated.

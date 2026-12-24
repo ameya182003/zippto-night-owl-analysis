@@ -55,3 +55,10 @@ SELECT
  (SELECT count(*) FROM fact_orders WHERE delivered_minutes IS NULL) AS delivered_without_minutes,
  (SELECT count(*) FROM fact_orders f JOIN customers c USING(customer_id) WHERE f.order_date < c.signup_date) AS orders_before_signup,
  (SELECT count(*) FROM fact_orders WHERE customer_id NOT IN (SELECT customer_id FROM experiment)) AS orders_by_customers_not_in_experiment;
+
+-- @DQ12 | Cross-system duplicates before and after the shift
+SELECT count(*) AS pairs,
+  count(*) FILTER (WHERE a.ts_ist = l.ts_ist) AS match_after,
+  count(*) FILTER (WHERE a.ts_naive = l.ts_naive) AS match_before
+FROM stg_orders a JOIN stg_orders l USING (order_id)
+WHERE a.source_system = 'app' AND l.source_system = 'legacy_pos';
