@@ -1,6 +1,6 @@
 -- 01_clean.sql : staging -> cleaned fact tables
 -- Issues handled (counts are reproduced in 02_data_quality.sql):
---  1. Duplicate order rows (same order_id arriving from app AND legacy_pos)
+--  1. Duplicate order rows (same order_id repeated in one system or across both)
 --  2. 13 city spellings -> 4 canonical cities (derived from store_id, the authoritative key)
 --  3. Mixed timezones: legacy_pos stamps are UTC ('...Z'), app stamps are IST -> convert all to IST
 --  4. Refunds stored as separate negative rows (order_id suffix '-R')
