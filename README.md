@@ -73,7 +73,7 @@ data/*.csv
 | M4 Experiment | p.4-5, p.7 | `sql/04_experiment.sql`, `analysis/experiment_stats.py` |
 | M5 Dashboard | p.5 | `app/streamlit_app.py` |
 | M6 CFO memo | p.1 | `report/build_report.py`, `report/CFO_memo.md` |
-| M7 AI judgment | p.6 | this file, below |
+| M7 AI judgment | p.6 | [report PDF](report/Zippto_Night_Owl_Report.pdf) |
 | Bonus | p.5, dashboard | `analysis/bonus.py`, `app/ask_data.py` |
 
 ## Data cleaning
