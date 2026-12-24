@@ -7,7 +7,7 @@ India AI Open, Round 2 · Data Analyst (Gen AI) · Build
 | Deliverable | Link |
 |---|---|
 | Live dashboard | https://zippto-night-owl-am.streamlit.app/ |
-| Report with CFO memo (PDF) | [report/Zippto_Night_Owl_Report.pdf](report/Zippto_Night_Owl_Report.pdf) |
+| Report with CFO memo (PDF) | [View on Google Drive](https://drive.google.com/file/d/19d7ntCkPrBp6Ve-lelhocP47Y98fqpXB/view?usp=sharing) · [PDF in repo](report/Zippto_Night_Owl_Report.pdf) |
 | Answers and queries | [ANSWERS.md](ANSWERS.md), [sql/](sql/) |
 
 If the dashboard shows a sleep screen, click the wake-up button and wait a minute or two.
